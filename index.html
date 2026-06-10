@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Pixel Heart Quest</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body id="body">
+    <div id="mobile-error">
+      <h2 id="mobile-heading">hey, there!</h2>
+      <h4 id="mobile-message">
+        This game works best on a laptop or desktop with arrow keys.
+      </h4>
+    </div>
+
+    <div id="welcome-page">
+      <div id="welcome-content">
+        <h1 id="welcome-heading">welcome!</h1>
+        <p id="intro-message">Hi! I made you a tiny pixel quest.</p>
+        <p>
+          <strong>objective:</strong>
+          <span id="objective-text">
+            Collect 3 hearts hidden in treasure chests, then find me waiting
+            somewhere on the map.
+          </span>
+        </p>
+        <p id="signoff-text">good luck!</p>
+        <button id="start-button">begin</button>
+      </div>
+    </div>
+
+    <div id="map-container">
+      <img id="map-img" src="img/map.png" alt="Pixel game map" />
+      <div id="character" aria-label="player character"></div>
+      <img id="character2" src="img/char2.png" alt="person to find" />
+      <img
+        id="chest1"
+        class="chest l"
+        src="img/chest-l-closed.png"
+        alt="treasure chest"
+      />
+      <img
+        id="chest2"
+        class="chest r"
+        src="img/chest-r-closed.png"
+        alt="treasure chest"
+      />
+      <img
+        id="chest3"
+        class="chest r"
+        src="img/chest-r-closed.png"
+        alt="treasure chest"
+      />
+    </div>
+
+    <div id="pet-companion" aria-label="pet companion"></div>
+
+    <div id="clue">
+      <img id="heart" src="img/heart.gif" alt="heart" />
+      <p id="heart-found-text">you found one heart!</p>
+      <button id="collect-heart">collect</button>
+    </div>
+
+    <div id="almost-final-popup">
+      <h3 id="almost-heading">hey, there!</h3>
+      <p id="almost-message">
+        You found me! Collect all 3 hearts from the treasure chests, then come
+        back to finish the game.
+      </p>
+      <button id="close-almost">x</button>
+    </div>
+
+    <div id="final-popup">
+      <h1 id="ending-heading">success!!</h1>
+      <p id="ending-message">Yay, you found me!</p>
+      <div>
+        <button id="yes" onclick="window.location.reload()">play again</button>
+        <button id="no-button" onmousemove="moveButton()">
+          actually, i don't love this...
+        </button>
+      </div>
+    </div>
+
+    <div id="heart-counter-box">
+      <img id="counter-heart" src="img/heart.gif" alt="heart" />
+      <p id="heart-counter"></p>
+    </div>
+
+    <img id="confetti" src="img/confetti.gif" alt="" />
+    <audio id="myAudio" loop src="audio/bg.mp3"></audio>
+    <audio id="chestAudio" src="audio/chest.wav"></audio>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
